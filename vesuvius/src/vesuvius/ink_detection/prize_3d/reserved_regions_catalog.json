@@ -1,0 +1,109 @@
+[
+  {
+    "scroll": "PHerc0125",
+    "volume_id": "20250821151825",
+    "zarr_name": "20250821151825-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+    "z_total": 20840,
+    "voxel_size_um": 9.362,
+    "other_zarr_volumes": []
+  },
+  {
+    "scroll": "PHerc0191",
+    "volume_id": "20250821151635",
+    "zarr_name": "20250821151635-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+    "z_total": 18977,
+    "voxel_size_um": 9.362,
+    "other_zarr_volumes": []
+  },
+  {
+    "scroll": "PHerc0211",
+    "volume_id": "20250821151803",
+    "zarr_name": "20250821151803-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+    "z_total": 19416,
+    "voxel_size_um": 9.362,
+    "other_zarr_volumes": []
+  },
+  {
+    "scroll": "PHerc0257",
+    "volume_id": "20250821151750",
+    "zarr_name": "20250821151750-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+    "z_total": 18872,
+    "voxel_size_um": 9.362,
+    "other_zarr_volumes": []
+  },
+  {
+    "scroll": "PHerc0268",
+    "volume_id": "20251110183117",
+    "zarr_name": "20251110183117-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+    "z_total": 14833,
+    "voxel_size_um": 8.64,
+    "other_zarr_volumes": []
+  },
+  {
+    "scroll": "PHerc0358",
+    "volume_id": "20250821151737",
+    "zarr_name": "20250821151737-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+    "z_total": 14744,
+    "voxel_size_um": 9.362,
+    "other_zarr_volumes": []
+  },
+  {
+    "scroll": "PHerc0800",
+    "volume_id": "20250521135224",
+    "zarr_name": "20250521135224-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+    "z_total": 24298,
+    "voxel_size_um": 8.64,
+    "other_zarr_volumes": []
+  },
+  {
+    "scroll": "PHerc0813",
+    "volume_id": "20250821151723",
+    "zarr_name": "20250821151723-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+    "z_total": 16993,
+    "voxel_size_um": 9.362,
+    "other_zarr_volumes": []
+  },
+  {
+    "scroll": "PHerc0826",
+    "volume_id": "20250821151701",
+    "zarr_name": "20250821151701-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+    "z_total": 16920,
+    "voxel_size_um": 9.362,
+    "other_zarr_volumes": []
+  },
+  {
+    "scroll": "PHerc1203",
+    "volume_id": "20250820131727",
+    "zarr_name": "20250820131727-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+    "z_total": 18977,
+    "voxel_size_um": 9.362,
+    "other_zarr_volumes": [
+      "20260319130212-2.403um-0.2m-77keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+      "20260319130212-2.403um-0.2m-77keV-masked.zarr"
+    ]
+  },
+  {
+    "scroll": "PHerc1218",
+    "volume_id": "20250521120456",
+    "zarr_name": "20250521120456-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+    "z_total": 23247,
+    "voxel_size_um": 8.64,
+    "other_zarr_volumes": []
+  },
+  {
+    "scroll": "PHerc1447",
+    "volume_id": "20250521151220",
+    "zarr_name": "20250521151220-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+    "z_total": 24297,
+    "voxel_size_um": 8.64,
+    "other_zarr_volumes": []
+  },
+  {
+    "scroll": "PHerc1545",
+    "volume_id": "20250821151648",
+    "zarr_name": "20250821151648-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+    "z_total": 20961,
+    "voxel_size_um": 9.362,
+    "other_zarr_volumes": []
+  }
+]

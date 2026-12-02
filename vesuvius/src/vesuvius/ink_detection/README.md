@@ -15,6 +15,37 @@ From `villa/vesuvius`:
 uv sync --extra models --extra tests
 ```
 
+## 3D Ink Prize diagnostics
+
+From the package environment, use the offline auditor or score an existing
+CT/prediction pair.
+
+```bash
+python -m vesuvius.ink_detection.prize_3d table
+python -m vesuvius.ink_detection.prize_3d audit-config configs/run.json --json
+python -m vesuvius.ink_detection.prize_3d eval-antibleed \
+  --ct ct.ome.zarr --pred prediction.ome.zarr --bbox 1000 1128 200 328 300 428 \
+  --voxel-um 8.64 --out-json diagnostic.json --out-png diagnostic.png
+```
+
+`audit-tifxyz` checks surface Z bounds and patch overhang. `submission-report`
+formats the same findings as Markdown. Audit exit code 0 means the checked
+declarations passed. Exit code 1 means a rule failed or evidence is needed.
+Alternate scans and pyramid levels without registration to the listed level 0
+require review. Checkpoint matching identifies declared ScrollPrize DINOVOL
+references. It does not check the bytes of local checkpoints. See the
+[official rules](https://scrollprize.org/prizes#3d-ink-detection-prize).
+
+`eval-antibleed` requires SciPy and matches arrays in ZYX on the same voxel grid.
+For a large volume, give a half-open `--bbox Z0 Z1 Y0 Y1 X0 X1` to read only
+that crop. Zarr uses the standard `vc_reader` path when installed. The local
+fallback supports memory-mapped NumPy and raw, gzip or zlib Zarr v2 chunks.
+Supply `--tifxyz` in the selected level's coordinates and `--ink-label` aligned
+to it to add supervised recto and neighbor measurements. The label-free
+report uses the CT crop alone for papyrus and air-gap geometry. In both modes
+these are diagnostics of existing scores. An undetected or out-of-window
+neighbor gives unavailable metrics rather than assumed zero leakage.
+
 ## Data
 
 Each labeled segment is one directory holding its label zarrs beside its
